@@ -1,0 +1,2 @@
+# Leading-Cone-Calorimeter-Manufacturer-for-Advanced-Fire-Testing-Solutions
+A Cone Calorimeter is one of the most important instruments used in fire testing laboratories worldwide. It is designed to measure the heat release rate, smoke production, mass loss rate, ignition time, and other critical fire performance characteristics of materials. As fire safety regulations continue to become more stringent across industries, 
